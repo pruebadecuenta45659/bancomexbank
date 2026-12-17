@@ -8,7 +8,7 @@ public class main {
 
     public static void main(String[] args) {
 
-        System.out.println("===== BANCO MEXBANK =====\n");
+        System.out.println(" BANCO MEXBANK \n");
 
         // ----- TARJETA DE CRÉDITO -----
         System.out.println("--- Tarjeta de Crédito ---");
@@ -37,6 +37,6 @@ public class main {
         ahorro.invertir(1000);
         System.out.println("Después de invertir $1000 (+10%): " + ahorro.mostrarEstado());
 
-        System.out.println("\n=========================");
+        System.out.println("\n");
     }
 }

@@ -35,4 +35,3 @@ public class TarjetaCredito extends Cuenta {
         System.out.println("Cargo aplicado: $" + cantidad);
         System.out.println("Interés aplicado (15%): $" + interes);
     }
-}

@@ -40,4 +40,3 @@ public class cuentaahorro extends Cuenta {
         System.out.println("Rendimiento aplicado (10%): $" + rendimiento);
         System.out.println("Saldo total después de inversión: $" + getMontoActual());
     }
-}

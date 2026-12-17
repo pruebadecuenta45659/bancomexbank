@@ -31,4 +31,3 @@ public class TarjetaDebito extends Cuenta {
         setMontoActual(getMontoActual() - cantidad);
         return true;
     }
-}
