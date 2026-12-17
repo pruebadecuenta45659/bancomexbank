@@ -39,3 +39,4 @@ public class Cuenta {
     public String mostrarEstado() {
         return "Saldo: $" + String.format("%.2f", montoActual);
     }
+}
